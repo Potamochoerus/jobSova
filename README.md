@@ -1,0 +1,2 @@
+# jobSova
+Job hunting tool
